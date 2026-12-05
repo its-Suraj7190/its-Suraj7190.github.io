@@ -499,3 +499,32 @@ main{
 .resume-links a{
  text-decoration: none;
 }
+
+.art-card {
+    background: #ffffff;
+    border: 1px solid #dcdcdc;
+    border-radius: 15px;
+    padding: 20px;
+    margin-bottom: 20px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+/*Arts */
+.art-card h3 {
+    margin-bottom: 10px;
+}
+
+.art-card a {
+    text-decoration: none;
+    color: #1a3cff;
+}
+
+.art-card a:hover {
+    text-decoration: underline;
+}
+
+.art-card p {
+    margin: 0;
+    color: #555;
+    line-height: 1.6;
+}
