@@ -1,1 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Albert_Einstein</title>
 
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #111;
+            color: white;
+            text-align: center;
+            margin: 0;
+            padding: 20px;
+        }
+
+        h1 {
+            margin-bottom: 30px;
+        }
+
+        .gallery {
+            display: flex;
+            gap: 20px;
+            overflow-x: auto;
+            padding: 10px;
+        }
+
+        .gallery img {
+            height: 350px;
+            width: auto;
+            border-radius: 10px;
+            transition: transform 0.3s ease;
+        }
+
+        .gallery img:hover {
+            transform: scale(1.05);
+        }
+
+        .gallery::-webkit-scrollbar {
+            height: 8px;
+        }
+
+        .gallery::-webkit-scrollbar-thumb {
+            background: #666;
+            border-radius: 5px;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Divine Gods Collection</h1>
+
+    <div class="gallery">
+        <img src="../assets/arts/Marvel/art1.jpg" alt="Art 1">
+        <img src="../assets/arts/Marvel/art2.jpg" alt="Art 2">
+        <img src="../assets/arts/Marvel/art3.jpg" alt="Art 3">
+    </div>
+</body>
+</html>
