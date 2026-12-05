@@ -528,3 +528,18 @@ main{
     color: #555;
     line-height: 1.6;
 }
+
+.art-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 25px rgba(0,0,0,0.15);
+}
+
+.art-card h3 a {
+    text-decoration: none;
+    color: #1a3cff;
+    transition: color 0.3s ease;
+}
+
+.art-card:hover h3 a {
+    color: #0033cc;
+}
