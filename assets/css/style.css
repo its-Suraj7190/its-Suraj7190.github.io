@@ -522,24 +522,18 @@ main{
 }
 
 /* Card hover effect */
-.art-card:hover{
-    transform:translateY(-4px);
-    box-shadow:0 8px 25px rgba(0,0,0,.12);
-}
-
-/* Clickable title */
-.art-card a{
+.project a{
     color:#2563eb;
     text-decoration:none;
 
+    display:inline-block;
     padding:4px 8px;
     border-radius:6px;
 
-    transition:all .3s ease;
+    transition:all .25s ease;
 }
 
-/* Title hover effect */
-.art-card a:hover{
+.project a:hover{
     background:#000000;
     color:#ffffff;
     text-decoration:underline;
