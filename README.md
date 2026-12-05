@@ -28,8 +28,8 @@ The website emphasizes a clean and minimal academic design while maintaining res
 * Home
 * About
 * Education
-* Arts
 * Research
+* Arts
 * Software Projects
 * Publications
 * Resume
