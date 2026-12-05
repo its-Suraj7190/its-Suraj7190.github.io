@@ -28,6 +28,7 @@ The website emphasizes a clean and minimal academic design while maintaining res
 * Home
 * About
 * Education
+* Arts
 * Research
 * Software Projects
 * Publications
