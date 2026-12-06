@@ -525,11 +525,14 @@ main{
 .project a{
     color:#2563eb;
     text-decoration:none;
-    transition:color .3s ease;
+    display:inline-block;
+    padding:4px 8px;
+    border-radius:6px;
+    transition:all .25s ease;
 }
 
 .project a:hover{
-    background:transparent;
-    color: cyan;
+    background:#000000;
+    color:#ffffff;
     text-decoration:underline;
 }
