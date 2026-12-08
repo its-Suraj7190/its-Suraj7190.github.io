@@ -14,6 +14,7 @@ The website emphasizes a clean and minimal academic design while maintaining res
 
 * Personal introduction and academic profile
 * Educational background
+* Pencil Sketched Pictures
 * Research papers with direct Zenodo links
 * Software projects with GitHub repositories
 * Publication profile through ORCID
@@ -111,7 +112,6 @@ Research Interests:
 * Mathematical Modeling
 * Computational Mathematics
 * Algorithm Design
-* Coordinate Geometry
 * Educational Software Development
 * Software Engineering
 
