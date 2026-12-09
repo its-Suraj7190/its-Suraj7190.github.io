@@ -535,9 +535,3 @@ main{
     background:#000000;
     text-decoration:underline;
 }
-
-.gallery figcaption{
-    color: #000000;
-    margin-top: 8px;
-    font-size: 14px;
-}
