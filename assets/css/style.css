@@ -535,7 +535,7 @@ main{
     background:#000000;
     text-decoration:underline;
 }
-figcaption{
+.gallery figcaption{
     color: black;
     margin-top: 8px;
     font-size: 14px;
