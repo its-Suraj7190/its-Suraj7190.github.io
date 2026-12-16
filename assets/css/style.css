@@ -535,3 +535,14 @@ main{
     background:#000000;
     text-decoration:underline;
 }
+.gallery figure a {
+    display: inline-block;
+    margin-top: 8px;
+    color: blue;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.gallery figure a:hover {
+    text-decoration: underline;
+}
