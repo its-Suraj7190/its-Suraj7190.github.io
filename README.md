@@ -34,6 +34,7 @@ The website emphasizes a clean and minimal academic design while maintaining res
 * Software Projects
 * Publications
 * Resume
+* Quotes
 
 ---
 
