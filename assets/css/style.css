@@ -546,3 +546,10 @@ main{
 .gallery figure a:hover {
     text-decoration: underline;
 }
+
+.blue-line {
+    border: none;
+    height: 2px;
+    background-color: #3974d7;
+    margin: 12px 0 20px;
+}
